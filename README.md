@@ -87,7 +87,7 @@ Applied to training data to balance class distribution.
 
 ---
 
-## 🧠 Neural Network Model
+## Neural Network Model
 
 ### Architecture:
 - Input → 64 neurons
